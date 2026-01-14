@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venus Villa - Meal Selection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Venus Villa</h1>
+            <p class="subtitle">Meal Selection</p>
+        </header>
+
+        <div class="guest-config">
+            <div class="config-group">
+                <label>No. of Guests</label>
+                <div class="counter">
+                    <button class="counter-btn" id="guests-minus">-</button>
+                    <input type="number" id="guests-count" value="1" min="1" max="16" readonly>
+                    <button class="counter-btn" id="guests-plus">+</button>
+                </div>
+            </div>
+
+            <div class="config-group">
+                <label>No. of Days</label>
+                <div class="counter">
+                    <button class="counter-btn" id="days-minus">-</button>
+                    <input type="number" id="days-count" value="1" min="1" max="10" readonly>
+                    <button class="counter-btn" id="days-plus">+</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="days-container"></div>
+
+        <div class="summary-section">
+            <button class="submit-btn" id="calculate-btn">Calculate Total</button>
+            <div id="total-cost" class="total-cost"></div>
+        </div>
+
+        <div class="important-notes" id="important-notes">
+            <h3>Important Notes</h3>
+            <ul id="notes-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

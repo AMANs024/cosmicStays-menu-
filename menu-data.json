@@ -1,0 +1,67 @@
+{
+  "veg_dry_dishes": [
+    "Baingan Bharta",
+    "Bhendi Fry",
+    "Aloo Jeera",
+    "Cauliflower",
+    "Cabbage",
+    "Mix Veg",
+    "French Beans",
+    "Matki Usal",
+    "Lasooni Methi",
+    "Gavar",
+    "Stuffed Baingan",
+    "Stuffed Capsicum"
+  ],
+  "veg_gravy_dishes": [
+    "Besan Pithla",
+    "Paneer Masala",
+    "Palak Paneer",
+    "Matar Paneer",
+    "Aloo Matar",
+    "Akkha Masoor",
+    "Aloo Baingan",
+    "Palak Saag",
+    "Chole Masala",
+    "Matki Rassa",
+    "Cauliflower Curry"
+  ],
+  "dal_options": [
+    "Dal Fry",
+    "Dal Tadka",
+    "Varan",
+    "Mix Dal",
+    "Plain Dal",
+    "Split Masoor"
+  ],
+  "non_veg_prep_styles": [
+    "Red Masala",
+    "Kala Masala",
+    "Green Masala"
+  ],
+  "hi_tea_menu": [
+    "Kanda Bhaji",
+    "Batata Bhaji",
+    "Masala Maggi",
+    "Batata Vada",
+    "Sabudana Vada",
+    "Plain Veg Sandwich",
+    "Bhel"
+  ],
+  "pricing": {
+    "veg_per_head": 1200,
+    "chicken_per_head": 1500
+  },
+  "important_notes": [
+    "Order food at least 24 hrs in advance; last-minute arrangements not available.",
+    "Veg meals: Choose one dry and one gravy sabji per meal for the group.",
+    "Chicken meals: Only one preparation style for the group per meal.",
+    "Breakfast: Two varieties available; choose either one veg or one egg option.",
+    "Evening hi-tea: One snack preparation for the group.",
+    "BBQ: Marinade provided; self-grilling required, caretaker initiates BBQ.",
+    "If you don't want to opt for thali format for veg lunch or dinner, a combination of Pav Bhaji and Pulao can also be served.",
+    "Ingredients subject to availability; alternatives offered if needed.",
+    "Fish/Mutton available at extra cost, subject to availability.",
+    "No Chinese or other unlisted food preparations available."
+  ]
+}
